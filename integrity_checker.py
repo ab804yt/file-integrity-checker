@@ -25,3 +25,4 @@ if file_hash:
     print("\nFile Integrity Check")
     print("--------------------")
     print("SHA-256:", file_hash)
+input("\nPress Enter to exit...")
